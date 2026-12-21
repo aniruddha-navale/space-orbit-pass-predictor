@@ -1,6 +1,6 @@
 # Orbit Pass Predictor
 
-[![CI](https://github.com/aniruddha-navale/orbit-pass-predictor/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/orbit-pass-predictor/actions/workflows/ci.yml)
+[![CI](https://github.com/aniruddha-navale/space-orbit-pass-predictor/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-navale/space-orbit-pass-predictor/actions/workflows/ci.yml)
 
 A small Python package and command-line tool that predicts when a satellite is visible from a ground station. It downloads current orbital elements (TLEs) from CelesTrak, propagates them with SGP4, converts positions from the TEME frame to Earth-fixed coordinates, and computes azimuth, elevation, range and pass times, with ground track and sky plots.
 
