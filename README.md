@@ -82,7 +82,7 @@ docs/live/                latest live prediction, updated by CI
 
 ## Author
 
-Aniruddha Navale, MSc Space Technologies and Business, University of Luxembourg. Built in December 2026.
+Anirudha Navale, MSc Space Technologies and Business, University of Luxembourg. Built in December 2026.
 
 ## License
 
