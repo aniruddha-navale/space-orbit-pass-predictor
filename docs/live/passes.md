@@ -1,10 +1,10 @@
-ISS (ZARYA) (NORAD 25544), TLE epoch 2026-12-26 16:04 UTC  
-Station Luxembourg (49.6116 N, 6.1319 E, 0.30 km), 24 h from 2026-12-27 11:49 UTC, elevation >= 10 deg  
+ISS (ZARYA) (NORAD 25544), TLE epoch 2026-12-27 15:16 UTC  
+Station Luxembourg (49.6116 N, 6.1319 E, 0.30 km), 24 h from 2026-12-28 14:20 UTC, elevation >= 10 deg  
 
 | Rise (UTC) | Set (UTC) | Duration | Max elevation | Rise az | Set az |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-27 23:14:47 | 23:16:06 | 1m 18s | 10.4 deg | 146 deg | 123 deg |
-| 2026-12-28 00:48:18 | 00:54:49 | 6m 30s | 48.1 deg | 227 deg | 77 deg |
-| 2026-12-28 02:24:56 | 02:31:37 | 6m 41s | 64.5 deg | 268 deg | 74 deg |
-| 2026-12-28 04:01:52 | 04:08:34 | 6m 42s | 69.9 deg | 287 deg | 96 deg |
-| 2026-12-28 05:38:44 | 05:45:01 | 6m 16s | 38.6 deg | 281 deg | 141 deg |
+| 2026-12-29 00:00:10 | 00:06:18 | 6m 07s | 33.1 deg | 213 deg | 82 deg |
+| 2026-12-29 01:36:27 | 01:43:12 | 6m 44s | 75.5 deg | 260 deg | 73 deg |
+| 2026-12-29 03:13:26 | 03:20:06 | 6m 39s | 61.6 deg | 284 deg | 88 deg |
+| 2026-12-29 04:50:15 | 04:56:50 | 6m 34s | 56.0 deg | 285 deg | 127 deg |
+| 2026-12-29 06:28:13 | 06:31:13 | 3m 00s | 12.5 deg | 251 deg | 197 deg |
